@@ -37,13 +37,8 @@ for rh in rain:
                         if 0 <= my < N and 0 <= mx < N and area[my][mx] > rh and not visited[my][mx]:
                             q.append((my, mx))
                             visited[my][mx] = True
-                    # print('queue: ', q)
-                    # print('------------------------')
 
-    # print('cnt: ', cnt)
-    # print('------------------------')
-    # print('------------------------')
-    # print('------------------------')
+
     max_cnt = max(max_cnt, cnt)
 print(max_cnt)
 
